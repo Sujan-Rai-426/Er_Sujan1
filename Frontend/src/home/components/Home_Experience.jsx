@@ -37,7 +37,7 @@ const experienceData = {
         {
             degree: "Bachelor in Computer Engineering",
             institution: "Madan Bhandari Collage of Engineering",
-            location: "Urlabari-03, Jhapa. Nepal",
+            location: "Urlabari-03, Morang. Nepal",
             period: "2019 – 2024",
             description: "Specialized in Computer programming, Data Structure and Algorithms [DSA], Artificial Intelligence and Machine Learing.",
             achievements: ["Licensed Engineer registered in NEC"]
