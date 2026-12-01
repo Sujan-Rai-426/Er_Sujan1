@@ -8,7 +8,7 @@ import '../assets/css/Home_Hero.css';
 
 // Optional: profile image (replace with your actual image)
 import profileImg from '../assets/img/profile.jpg'; // or use a placeholder
-import { FaHandPaper, FaEnvelope, FaGithub, FaLinkedin, FaPaperPlane, FaPhone, FaYoutube } from 'react-icons/fa';
+import { FaHandPaper, FaEnvelope, FaGithub, FaLinkedin, FaPaperPlane, FaPhone, FaYoutube, FaFacebook, FaInstagram } from 'react-icons/fa';
 
 const Home_Hero = () => {
   const location = useLocation();
@@ -89,6 +89,12 @@ const Home_Hero = () => {
               </a>
               <a href="https://www.youtube.com/@CodeVora140" target="_blank" rel="noopener noreferrer">
                 <FaYoutube/>
+              </a>
+              <a href="https://www.facebook.com/sujan.rai.1042/" target="_blank" rel="noopener noreferrer">
+                <FaFacebook/>
+              </a>
+              <a href="https://www.instagram.com/er.sujan_rai/" target="_blank" rel="noopener noreferrer">
+                <FaInstagram/>
               </a>
               <a href="mailto:rsujan140.in@gmail.com">
                 <FaEnvelope/>
